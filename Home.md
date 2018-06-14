@@ -1,1 +1,1 @@
-[**Planned Features**](../Planned-Features)
+[**Planned Features**](Planned-Features)
