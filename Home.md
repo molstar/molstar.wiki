@@ -1,1 +1,4 @@
-Welcome to the molstar-proto wiki!
+Mol* wiki
+=========
+
+[Features](../Features)
