@@ -1,1 +1,1 @@
-[**Planned Features**](Planned-Features)
+To find out what we a re up to, see our list of [planned features](Planned-Features) and the [presentations & articles](Presentations-&-Articles) we created about Mol*.
