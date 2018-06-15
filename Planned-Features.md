@@ -33,7 +33,7 @@ mol-model
   - **Add operator that selects n-th highest occupancy conformation.**
 - **Custom properties/annotations.**
 - **Finish mmCIF exporter (include additional categories & custom properties).**
-- **Better symmetry mate generation.**
+- Generate full unit cell of crystal structures
 - Improve link/bond support (non-covalent interactions, etc.)
 - How to correctly handle _entity_poly_seq.hetero?
 - Loading of sequences from different sources
