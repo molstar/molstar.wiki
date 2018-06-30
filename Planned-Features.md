@@ -77,6 +77,7 @@ mol-geo
 - **Add support for more standard representations (cartoon, ball+stick).**
 - **Cartoon variants (e.g. border tubes, different cross sections, direction arrows, flat sheets, smoothing)**
 - **QuickSurf/Gaussian molecular surface**
+- **Distance restraints (from IHM, cross-link & computed)**
 - **Non-unit geometries, e.g. inter unit bonds**
 - HyperBalls
 - Bendix
@@ -97,11 +98,14 @@ mol-gl
 - **handle context loosing**
 - **near/far clipping and fog**
 - **have any object pickable (to select, highlight, identify)**
+- **interpolated images (e.g. slices from volumes)**
 - tiling of WebGL canvas to render multiple scenes side by side
 - imposter shaders
 - ambient occlusion (screen space and via 3D texture)
 - investigate rendering of primitive geometry using instancing (i.e. ‘double’ instancing in conjunction with object transformations)
 - arbitrary clipping planes, spherical clipping
+- direct volume rendering
+- investigate WebGL2
 
 mol-script
 -----
