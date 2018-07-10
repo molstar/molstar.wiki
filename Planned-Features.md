@@ -47,6 +47,7 @@ mol-model
 - Investigate creating schema of Structure & Model classes for serialization.
   - Modify CIF schema to support instancing & separate hierarchy from the data.
   - Have residues/chain/model instances
+- Handle alternate locations/configurations (all, prevalent, first, A, B, C, ...)
 
 mol-app
 -----
