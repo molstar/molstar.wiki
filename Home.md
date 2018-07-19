@@ -4,3 +4,4 @@ Next meeting scheduled for July 18th, 9am PDT or 6pm CEST on [Google Meet](https
 
 Meeting Notes
 * [July 11th](Meeting-Notes-July-11th)
+* [July 18th](Meeting-Notes-July-18th)
