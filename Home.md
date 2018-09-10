@@ -1,6 +1,6 @@
 To find out what we are up to, see our list of [planned features](Planned-Features) and the [presentations & articles](Presentations-&-Articles) we created about Mol*.
 
-Next meeting scheduled for August 29th, 9am PDT or 6pm CEST on [Google Meet](https://meet.google.com/hqd-uams-rxf).
+Next meeting scheduled for September 12th, 9am PDT or 6pm CEST on [Google Meet](https://meet.google.com/hqd-uams-rxf).
 
 Meeting Notes
 * [August 22nd](Meeting-Notes-August-22nd)
